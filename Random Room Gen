@@ -58,7 +58,7 @@ void RoomTypes(string Room)
             EndPointx = random.Next(5, 15);
             EndPointy = random.Next(5, 15);
             Console.WriteLine("(" + EndPointx + "," + EndPointy + "," + EndPointz + ")" + " (Endpoint)");
-            // Random Numbers in EndPoints are due to not having the acutal endpoints becuase i dunno i didnt fucking make it
+            // Random Numbers in EndPoints are due to not having the acutal endpoints becuase i dunno i didnt make it yet
         }
     }
 }
